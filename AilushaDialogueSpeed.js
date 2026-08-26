@@ -1,5 +1,5 @@
 //=============================================================================
-// AilushaDialogueSpeed.js
+// AilushaDialogueSpeed.js 
 // 对话加速插件 ver 1.2
 // 世間知らずの猫エルーシャ (RPG Maker MV) 用
 //

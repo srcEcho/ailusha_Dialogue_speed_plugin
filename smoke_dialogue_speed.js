@@ -1,6 +1,6 @@
 //=============================================================================
 // AilushaDialogueSpeed 冒烟测试
-// 模拟 RMMV 引擎环境，加载插件后验证：
+// 模拟 RMMV 引擎环境，加载插件后验证： 
 //   1. ConfigManager 持久化（makeData/applyData/readDialogueSpeed/clamp）
 //   2. Window_Options 选项条目（新增 dialogueSpeed、状态文本、OK/左右循环）
 //   3. Window_Message 按档位每帧推进 N 字、startWait 压缩、updateInput 跳暂停
