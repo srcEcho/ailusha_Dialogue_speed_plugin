@@ -33,7 +33,25 @@
 - `AilushaDialogueSpeed.js` — 插件本体
 - `smoke_dialogue_speed.js` — 冒烟测试（mock 引擎，60 断言）
 
-## 安装（已实装到 www_extracted）
+## 打包为 .elsmod（玩家分发）
+
+已生成可分发 Mod：`build/AilushaDialogueSpeed-1.2.0.elsmod`（作者 `2k4i`）。
+
+**玩家安装**（Windows）：
+1. 游戏目录已有艾露莎注入器（`ElushaInjector.exe`）——如无，先运行 `ElushaInstaller.exe` 安装
+2. 打开注入器 → 导入/拖放 `AilushaDialogueSpeed-1.2.0.elsmod`
+3. 开启插件开关 → 启动游戏（`Game.exe` / `nw.exe`）
+
+**重新打包**（Linux 无需 exe 开发者模式）：
+
+```bash
+python3 build_elsmod.py            # → build/AilushaDialogueSpeed-1.2.0.elsmod
+python3 build_elsmod.py --author 你的名字 --out 输出目录
+```
+
+脚本复刻注入器 `pack` 的输出结构，并做结构自检（`www/js/plugins/*.js` + `data/<Name>_<Author>/plugin.json`）。
+
+## 安装（解包模式开发，已实装到 www_extracted）
 
 1. 插件放入 `www_extracted/js/plugins/AilushaDialogueSpeed.js`
 2. `www_extracted/js/plugins.js` 在 `UTA_MessageSkip` 之后注册
